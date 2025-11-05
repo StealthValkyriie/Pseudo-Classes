@@ -1,0 +1,51 @@
+.untouched
+{
+    color: blue;
+    transition: 2s;
+}
+
+.untouched:hover
+{
+    color: red;
+}
+
+p
+{
+    color: aqua;
+    transition: 2s
+}
+
+p:hover
+{
+    color: brown;
+}
+
+input[type=button]
+{
+    color: orange;
+    background-color: azure;
+    transition: 0.3;
+    cursor: pointer;
+    box-shadow: 2px 2px 3px black;
+}
+
+input[type=button]:hover 
+{
+    background-color: deepskyblue;
+    transform: scale(1.1);
+}
+
+input[type=button]:active 
+{
+    transform: scale(0.9);
+}
+
+a:hover
+{
+    color: yellow;
+}
+
+a:active
+{
+    color: purple;
+}
